@@ -81,7 +81,7 @@ home=f'''
 <p class="intro">I research how technology, relationships and customer experience shape the choices people make, and I teach marketing that is grounded in evidence.</p>
 <div class="actions"><a class="btn btn-solid" href="contact.html">Get in touch</a><a class="btn btn-ghost" href="research.html">View publications</a><a class="tlink" href="{SCHOLAR}" target="_blank" rel="me noopener">Google Scholar profile</a></div>
 </div>
-<figure class="hero-photo" style="margin:0"><img src="img/class/applied-research-methods-lg.jpg" width="2000" height="1126" alt="Dr Surej P John with his postgraduate Applied Research Methods class at EIT"><figcaption>With my postgraduate Applied Research Methods class</figcaption></figure>
+<figure class="hero-photo hero-cert" style="margin:0"><a href="awards.html#scholarlyindex-2026"><img src="img/certs/scholarlyindex-top-2-percent-2026-lg.jpg" width="1700" height="1203" alt="ScholarlyIndex 2026 certificate naming Surej P. John a World Top 2% Scholar in Business, Management and Decision Sciences"></a><figcaption>World Top 2% Scholar, ScholarlyIndex 2026</figcaption></figure>
 </section>
 
 <section class="sec"><div class="wrap split">

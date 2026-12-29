@@ -82,10 +82,12 @@ p:last-child{margin-bottom:0}
 .hero-photo{position:relative;min-height:320px}
 .hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .hero-photo figcaption{position:absolute;left:16px;bottom:14px;font-size:13px;color:#fff;background:rgba(10,20,40,.62);padding:5px 10px;border-radius:4px}
-.hero-cert{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:clamp(20px,3vw,48px);background:var(--mist)}
-.hero-cert a{display:block;width:100%;max-width:900px}
-.hero-cert img{position:static;height:auto;object-fit:contain;display:block;box-shadow:0 6px 24px rgba(10,20,40,.14)}
-.hero-cert figcaption{position:static;background:none;color:var(--ink);font-size:14px;padding:0}
+/* home: recognition band under the hero */
+.recog{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.recog-img img{width:100%;box-shadow:0 6px 24px rgba(10,20,40,.14)}
+.recog h2{margin-bottom:14px}
+.recog p{max-width:52ch;margin:0 0 14px}
+@media(max-width:760px){.recog{grid-template-columns:minmax(0,1fr)}}
 
 /* page headers */
 .phead{background:var(--navy);color:#fff}
@@ -301,7 +303,6 @@ blockquote{margin:18px 0 0;font-family:var(--serif);font-size:19px;line-height:1
 .top .wrap{position:relative}
 .hero{grid-template-columns:minmax(0,1fr)}
 .hero-photo{order:-1;min-height:0;aspect-ratio:16/9}
-.hero-cert{aspect-ratio:auto}
 .hero-text{padding:40px var(--gut) 48px}
 .split,.about,.phead .wrap,.contact{grid-template-columns:minmax(0,1fr)}
 .about img{max-width:340px}
